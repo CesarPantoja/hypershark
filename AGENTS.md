@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## HyperShark architecture
+- Use TanStack Start file routes with shared `src/components/hs` presentation; each primary screen has a route for dependable navigation.
+- Keep the simulated mentor behind `MentorEngine` in `src/lib/mentor`; future live coaching replaces this contract without changing presentation.
+- Keep fictional prototype state in the shared store and browser storage after hydration; no external service is required for this hackathon demo.
